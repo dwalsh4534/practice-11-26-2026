@@ -1,0 +1,23 @@
+.container {
+  background-color: #ffffff;
+  border-radius: 12px;
+}
+
+body {
+  background-color: #38f0e0;
+}
+
+textarea {
+  border-radius: 4px;
+  width: 1200px;
+  height: 500px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  border-radius: 4px;
+}
